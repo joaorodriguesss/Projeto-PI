@@ -1,0 +1,46 @@
+```json
+{
+  "moments": [
+    {
+      "start": "00:00:06",
+      "end": "00:00:09",
+      "label": "KICKOFF"
+    },
+    {
+      "start": "00:40:14",
+      "end": "00:40:20",
+      "label": "GOAL",
+      "note": "Garnaccio scores after a defensive error by City."
+    },
+    {
+      "start": "00:42:24",
+      "end": "00:42:30",
+      "label": "GOAL",
+      "note": "Maynou scores with a well-placed shot."
+    },
+    {
+      "start": "00:56:46",
+      "end": "00:56:50",
+      "label": "YELLOW_CARD",
+      "note": "Maynou booked for a foul."
+    },
+    {
+      "start": "01:19:52",
+      "end": "01:19:54",
+      "label": "BIG_CHANCE",
+      "note": "Alvarez misses a clear chance."
+    },
+    {
+      "start": "01:22:34",
+      "end": "01:22:36",
+      "label": "RED_CARD",
+      "note": "A player sent off for a second yellow."
+    },
+    {
+      "start": "01:38:12",
+      "end": "01:38:14",
+      "label": "FULLTIME"
+    }
+  ]
+}
+```

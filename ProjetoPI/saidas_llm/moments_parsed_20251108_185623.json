@@ -1,0 +1,22 @@
+{
+  "moments": [
+    {
+      "start": "00:28:00",
+      "end": "00:30:00",
+      "label": "GOAL",
+      "note": "Garnaccio scores after a defensive error by City."
+    },
+    {
+      "start": "00:39:00",
+      "end": "00:42:00",
+      "label": "GOAL",
+      "note": "Maynou scores with a well-placed shot from a Bruno assist."
+    },
+    {
+      "start": "01:30:00",
+      "end": "01:32:00",
+      "label": "GOAL",
+      "note": "Fernandez scores to seal the victory for United."
+    }
+  ]
+}

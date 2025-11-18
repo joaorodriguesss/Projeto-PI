@@ -1,0 +1,46 @@
+```json
+{
+  "moments": [
+    {
+      "start": "00:00:00",
+      "end": "00:00:15",
+      "label": "KICKOFF"
+    },
+    {
+      "start": "00:40:12",
+      "end": "00:40:27",
+      "label": "GOAL",
+      "note": "Garnaccio scores the first goal for United."
+    },
+    {
+      "start": "00:42:24",
+      "end": "00:42:39",
+      "label": "GOAL",
+      "note": "Maynou scores the second goal for United."
+    },
+    {
+      "start": "00:56:00",
+      "end": "00:56:15",
+      "label": "YELLOW_CARD",
+      "note": "Yellow card issued to Maynou."
+    },
+    {
+      "start": "01:00:00",
+      "end": "01:00:15",
+      "label": "SUBSTITUTION",
+      "note": "Kovacic and Ake substituted for Docku and Icanci."
+    },
+    {
+      "start": "01:20:00",
+      "end": "01:20:15",
+      "label": "CROWD_MOMENT",
+      "note": "Fans cheering after United's second goal."
+    },
+    {
+      "start": "01:30:00",
+      "end": "01:30:15",
+      "label": "FULLTIME"
+    }
+  ]
+}
+```

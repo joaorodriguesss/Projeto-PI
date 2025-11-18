@@ -1,0 +1,28 @@
+{
+  "moments": [
+    {
+      "start": "00:41:06",
+      "end": "00:41:21",
+      "label": "GOAL",
+      "note": ""
+    },
+    {
+      "start": "00:41:21",
+      "end": "00:41:41",
+      "label": "GOAL",
+      "note": "replay"
+    },
+    {
+      "start": "00:40:24",
+      "end": "00:40:39",
+      "label": "GOAL",
+      "note": ""
+    },
+    {
+      "start": "00:40:39",
+      "end": "00:40:59",
+      "label": "GOAL",
+      "note": "replay"
+    }
+  ]
+}

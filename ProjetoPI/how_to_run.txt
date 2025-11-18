@@ -1,0 +1,9 @@
+.venv\Scripts\activate
+
+pip install -U nvidia-cudnn-cu12 nvidia-cublas-cu12
+
+$env:Path += ";" + (python -c "import pathlib; import nvidia.cudnn as m; print(str((pathlib.Path(m.__path__[0])/'bin').resolve()))")
+$env:Path += ";" + (python -c "import pathlib; import nvidia.cublas as m; print(str((pathlib.Path(m.__path__[0])/'bin').resolve()))")
+
+python transcrever_video.py dados/city_united_1_2.mp3 --device cuda --compute-type float16 --beam-size 1 --chunk-ms 15000 --language en --model small --out-dir .\saidas --stream 100
+

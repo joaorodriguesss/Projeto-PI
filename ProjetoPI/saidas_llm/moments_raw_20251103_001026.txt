@@ -1,0 +1,54 @@
+{
+  "moments": [
+    {
+      "start": "00:00:00",
+      "end": "00:00:12",
+      "label": "GOAL"
+    },
+    {
+      "start": "00:40:00",
+      "end": "00:40:12",
+      "label": "GOAL"
+    },
+    {
+      "start": "00:40:12",
+      "end": "00:40:20",
+      "label": "YELLOW_CARD"
+    },
+    {
+      "start": "00:47:00",
+      "end": "00:47:12",
+      "label": "SAVE"
+    },
+    {
+      "start": "00:57:00",
+      "end": "00:57:12",
+      "label": "BIG_CHANCE"
+    },
+    {
+      "start": "01:00:00",
+      "end": "01:00:12",
+      "label": "SAVE"
+    },
+    {
+      "start": "01:10:00",
+      "end": "01:10:12",
+      "label": "BIG_CHANCE"
+    },
+    {
+      "start": "01:20:00",
+      "end": "01:20:12",
+      "label": "SAVE"
+    },
+    {
+      "start": "01:30:00",
+      "end": "01:30:12",
+      "label": "SUBSTITUTION"
+    },
+    {
+      "start": "01:40:00",
+      "end": "01:40:12",
+      "label": "SUBSTITUTION"
+    }
+  ]
+}
